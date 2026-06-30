@@ -1,0 +1,8 @@
+{
+  "name": "Dr. Abdullah Al Jubair Portfolio",
+  "description": "Professional medical portfolio website for Dr. Abdullah Al Jubair, MBBS, BCS (Health), practicing in Chandpur at Astha Digital Diagnostic Center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
